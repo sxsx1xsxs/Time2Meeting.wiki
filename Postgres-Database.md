@@ -1,6 +1,6 @@
 How to drop a database in postgres.
 
-first terminate all the connection to the database you want to delete
+first terminate all the connection to the database you want to delete \n
 $psql postgres
 
 =# SELECT pg_terminate_backend(pg_stat_activity.pid)
