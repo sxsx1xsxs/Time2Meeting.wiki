@@ -7,7 +7,7 @@
 * [Steps](https://github.com/sxsx1xsxs/Time2Meeting/wiki/Installation-Steps)
 
 ## Next Steps
-* [Future Improvements]
+* [Future Improvements](https://github.com/sxsx1xsxs/Time2Meeting/wiki/Future-Improvements)
 
 #### Developing Notes (For us in the process of development)
 * [Postgres database management script](https://github.com/sxsx1xsxs/Time2Meeting/wiki/Postgres-Database)
