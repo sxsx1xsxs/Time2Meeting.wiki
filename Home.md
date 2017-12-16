@@ -3,6 +3,7 @@
 * [Tech Overview](https://github.com/sxsx1xsxs/Time2Meeting/wiki/Technical-Aspects-Overview)
 * [Wireframe](https://wireframe.cc/pro/pp/fa3b9b1d4116228)
 * [Class & Data Model Design](http://github.com/sxsx1xsxs/Time2Meeting/wiki/Revised-Design)
+* [Continuous Integration and Coverage](http://github.com/sxsx1xsxs/Time2Meeting/wiki/CI&Coverage)
 * [Screenshots](https://github.com/sxsx1xsxs/Time2Meeting/wiki/Screenshots-of-Our-Web-Application)
 
 ## Installation
