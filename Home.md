@@ -4,4 +4,5 @@
 
 
 ## Developing Notes (For us in the process of development)
-* [database management script] (https://github.com/sxsx1xsxs/Time2Meeting/wiki/Postgres-Database)
+* [database management script](https://github.com/sxsx1xsxs/Time2Meeting/wiki/Postgres-Database)
+* [Zhidong Liu](https://github.com/tonyshadow)
