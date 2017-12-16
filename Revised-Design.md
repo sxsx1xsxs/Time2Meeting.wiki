@@ -1,5 +1,7 @@
 ![CRC Cards](https://raw.githubusercontent.com/sxsx1xsxs/Time2Meeting/6307513f5a1c7c0e972c50d3fba2e6cda9819062/wiki_files/images/CRC_Card.jpg)
 
+![Class Diagram](https://raw.githubusercontent.com/sxsx1xsxs/Time2Meeting/6307513f5a1c7c0e972c50d3fba2e6cda9819062/wiki_files/images/Class_Diagram.jpg)
+
 Class ​diagrams:
 According to the above CRC cards, we create these diagrams. There are mainly 3
 associations among these classes. Each user can attend several events, users can
