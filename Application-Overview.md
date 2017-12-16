@@ -20,13 +20,13 @@ Students often find it difficult to schedule a meeting when different team membe
 * After the deadline, the event organizer looks at all participants' availability in one calendar with each time slots marked by how many people are available and then the organizer confirms a schedule for the event and every user will see the decision in their personal notification center.
 
 ## User Stories:
-✅"As a meeting organizer, I want to create a meeting within a time range."
-✅"As a user, I would like to log in easily through my Google account."
-✅"As a common user, I want to choose my available time slots for a meeting I am invited."
-✅"As a meeting organizer, I want to get the result of available time slots for every member, and make the final decision accordingly."
-✅“As a common user, I want to keep track of the meeting which I am involved.”
-✅“As a meeting organizer, I want to invite the meeting members to join this meeting via email."
-✅"As an organizer, I want to be able to abort events."
-✅"As a user, I want to save contacts so that next time if I want to invite the same person, I can invite them directly without the trouble of entering their email address."
-✅"As a user, I want to update an event I organize."
-✅"As a user, I want to see the details of the events I participate in."
+* "As a meeting organizer, I want to create a meeting within a time range."
+* "As a user, I would like to log in easily through my Google account."
+* "As a common user, I want to choose my available time slots for a meeting I am invited."
+* "As a meeting organizer, I want to get the result of available time slots for every member, and make the final decision accordingly."
+* “As a common user, I want to keep track of the meeting which I am involved.”
+* “As a meeting organizer, I want to invite the meeting members to join this meeting via email."
+* "As an organizer, I want to be able to abort events."
+* "As a user, I want to save contacts so that next time if I want to invite the same person, I can invite them directly without the trouble of entering their email address."
+* "As a user, I want to update an event I organize."
+* "As a user, I want to see the details of the events I participate in."
