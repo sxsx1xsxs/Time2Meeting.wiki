@@ -5,3 +5,4 @@
 
 #### Developing Notes (For us in the process of development)
 * [Postgres database management script](https://github.com/sxsx1xsxs/Time2Meeting/wiki/Postgres-Database)
+* [Collect static files script](https://github.com/sxsx1xsxs/Time2Meeting/wiki/Static-files)
