@@ -1,8 +1,8 @@
 ## Time2Meeting
 * [Application Overview](https://github.com/sxsx1xsxs/Time2Meeting/wiki/Application-Overview)
 * [Tech Overview](https://github.com/sxsx1xsxs/Time2Meeting/wiki/Technical-Aspects-Overview)
-* [Revised Wireframe](https://wireframe.cc/pro/pp/fa3b9b1d4116228)
-* [Revised Design](http://github.com/sxsx1xsxs/Time2Meeting/wiki/Revised-Design)
+* [Wireframe](https://wireframe.cc/pro/pp/fa3b9b1d4116228)
+* [Class & Data Model Design](http://github.com/sxsx1xsxs/Time2Meeting/wiki/Revised-Design)
 * [Screenshots](https://github.com/sxsx1xsxs/Time2Meeting/wiki/Screenshots-of-Our-Web-Application)
 
 ## Installation
