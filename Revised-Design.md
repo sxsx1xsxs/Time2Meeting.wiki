@@ -10,7 +10,8 @@ Data Models:
 There are in total three classes in the model file, which including the Events class; User
 class and Timeslot Class. Each class has its own attributes and according to the needs.
 
-   class Profile(models.Model):
+  ~~~~ 
+class Profile(models.Model):
     user = models.OneToOneField(User, unique=True, null=False, db_index=True)
     bio = models.TextField(max_length=500, blank=True)
     location = models.CharField(max_length=30, blank=True)
@@ -27,6 +28,7 @@ class Events(models.Model):
     duration = models.DurationField()
     status = models.CharField(max_length=10, default='Available')
     info = models.TextField(null=True, blank=True)
+
     def __str__(self):
         return self.event_name
 
