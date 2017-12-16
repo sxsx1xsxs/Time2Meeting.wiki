@@ -1,13 +1,13 @@
 ## Time2Meeting
 * [Application Overview]
 * [Revised Wireframe](https://wireframe.cc/pro/pp/fa3b9b1d4116228)
-*
-
+* [Screenshots]
 
 ## Installation
 * [Steps]
 
-
+## Next Steps
+* [Future Improvements]
 
 #### Developing Notes (For us in the process of development)
 * [Postgres database management script](https://github.com/sxsx1xsxs/Time2Meeting/wiki/Postgres-Database)
