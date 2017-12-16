@@ -1,5 +1,4 @@
-* [[/wiki_files/images/CRC_Cards.jpg|ALT TEXT]]
-* [CRC Card & Class Diagrams](wiki_files/images/CRC_Cards.jpg "Design Diagrams")
+![CRC Card](https://raw.githubusercontent.com/sxsx1xsxs/Time2Meeting/61ce444526e149193fbd7700e40c38fb2fab4cf6/wiki_files/images/CRC_Cards.jpg)
 
 Class ​diagrams:
 According to the above CRC cards, we create these diagrams. There are mainly 3
