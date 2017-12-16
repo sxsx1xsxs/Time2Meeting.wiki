@@ -4,7 +4,7 @@
 * [Screenshots](https://github.com/sxsx1xsxs/Time2Meeting/wiki/Screenshots-of-Our-Web-Application)
 
 ## Installation
-* [Steps]
+* [Steps](https://github.com/sxsx1xsxs/Time2Meeting/wiki/Installation-Steps)
 
 ## Next Steps
 * [Future Improvements]
