@@ -10,19 +10,13 @@ Data Models:
 There are in total three classes in the model file, which including the Events class; User
 class and Timeslot Class. Each class has its own attributes and according to the needs.
 
-class Profile(models.Model):
-    """
-    Module for profile.
-    """
+   class Profile(models.Model):
     user = models.OneToOneField(User, unique=True, null=False, db_index=True)
     bio = models.TextField(max_length=500, blank=True)
     location = models.CharField(max_length=30, blank=True)
     birth_date = models.DateField(null=True, blank=True)
 
 class Events(models.Model):
-    """
-    Module for events table.
-    """
     event_name = models.CharField(max_length=300, blank=False)
     create_time = models.DateTimeField(default=datetime.datetime.now)
     time_range_start = models.DateTimeField(blank=False)
@@ -31,25 +25,18 @@ class Events(models.Model):
     final_time_end = models.DateTimeField(null=True, blank=True)
     deadline = models.DateTimeField()
     duration = models.DurationField()
-
-    // record the status of the event, "Available' or 'Abort'
     status = models.CharField(max_length=10, default='Available')
     info = models.TextField(null=True, blank=True)
-
     def __str__(self):
         return self.event_name
 
 class EventUser(models.Model):
-    """
-    Module for eventuser table, which is used for record role of user.
-    """
     event = models.ForeignKey(Events, on_delete=models.CASCADE)
     user = models.ForeignKey(User, null=True)
 
     class Meta:
         unique_together = ("event", "user")
 
-    // two roles: "O" for organizer, "P" for participant
     USER_ROLE = (
         ('o', 'Organizer'),
         ('p', 'Participant'),
@@ -57,9 +44,6 @@ class EventUser(models.Model):
     role = models.CharField(max_length=1, choices=USER_ROLE, default='p')
 
 class TimeSlots(models.Model):
-    """
-    Module for time slots table.
-    """
     event = models.ForeignKey(Events, on_delete=models.CASCADE)
     user = models.ForeignKey(User, null=True)
     time_slot_start = models.DateTimeField()
@@ -68,9 +52,6 @@ class TimeSlots(models.Model):
         unique_together = ("event", "user", "time_slot_start")
 
 class Invitation(models.Model):
-    """
-    Model for invitations.
-    """
     email = models.EmailField(max_length=254)
     event = models.ForeignKey(Events)
     inviter = models.ForeignKey(User, null=True, blank=True, on_delete=models.CASCADE)
