@@ -10,6 +10,8 @@
 * source env/bin/activate
 * cd Time2Meeting/
 * pip install -r requirements.txt
+* export EMAIL_HOST_PASSWORD='your password'
+* export EMAIL_HOST_USER='your_user_name@gmail.com'
 * python manage.py makemigrations
 * python manage.py migrate
 * python manage.py runserver
