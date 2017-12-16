@@ -1,3 +1,6 @@
+## Try Our Website
+www.when2meeting.com
+
 ## Project Overview
 Students often find it difficult to schedule a meeting when different team members have different schedules. It is hard for the meeting organizer to collect all team members' schedules and come up with a good meeting time for everyone. Time2Meeting is here for easier meeting scheduling. A meeting organizer can create an event and invite everyone in the group to join the event. After every team member put in their availability, Time2Meeting will show the organizer all participants' availability in one place. The meeting organizer can finalize the schedule for the event and send notifications to everyone via email and the message center in Time2Meeting.
 
