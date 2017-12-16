@@ -1,5 +1,5 @@
-* [[/Time2Meeting/wiki_files/images/CRC_Cards.jpg|ALT TEXT]]
-* [CRC Card & Class Diagrams](files/Class_and_Models.pdf "Design Diagrams")
+* [[/wiki_files/images/CRC_Cards.jpg|ALT TEXT]]
+* [CRC Card & Class Diagrams](wiki_files/images/CRC_Cards.jpg "Design Diagrams")
 
 Class ​diagrams:
 According to the above CRC cards, we create these diagrams. There are mainly 3
