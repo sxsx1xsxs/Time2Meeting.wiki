@@ -1,4 +1,4 @@
-![CRC Card](https://raw.githubusercontent.com/sxsx1xsxs/Time2Meeting/61ce444526e149193fbd7700e40c38fb2fab4cf6/wiki_files/images/CRC_Cards.jpg)
+![CRC Cards](https://raw.githubusercontent.com/sxsx1xsxs/Time2Meeting/6307513f5a1c7c0e972c50d3fba2e6cda9819062/wiki_files/images/CRC_Card.jpg)
 
 Class ​diagrams:
 According to the above CRC cards, we create these diagrams. There are mainly 3
