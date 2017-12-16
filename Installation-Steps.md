@@ -13,3 +13,9 @@
 * python manage.py makemigrations
 * python manage.py migrate
 * python manage.py runserver
+
+Now the development server is at http://127.0.0.1:8000/
+You can access it via your browser
+
+## Windows user
+* similar commands with windows specific way of doing the same thing
